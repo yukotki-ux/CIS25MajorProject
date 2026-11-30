@@ -1,7 +1,9 @@
+```mermaid
 classDiagram
     class House {
         -value : int
         -status : char //A, B, C or D
+        +House(int value, char status)
         +getValue() : int
         +updateValue(int amount) : void
         +getStatus() : char
@@ -11,6 +13,7 @@ classDiagram
         -name : string
         -satisfaction : int
         -preference : string
+        +FamilyMember(string name, string preference)
         +getName() : string
         +updateSatisfaction(int amount) : void //check if the remodeling matches their preference
     }
@@ -19,6 +22,7 @@ classDiagram
         -roomName : string
         -cost : int
         -duration : int
+        +Remodeling(string roomName, int cost, int duration)
         +getCost() : int
         +completeRemodel() : void
         

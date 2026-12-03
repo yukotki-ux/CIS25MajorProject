@@ -1,12 +1,21 @@
+#ifndef ROOM_H
+#define ROOM_H
+
+#include <string>
+
 class Room {
     private:
-        string name;
+        std::string name;
+        char status;
+        std::string need;
 
     public:
-        char status;
-        string need;
-        Room(string name, char status, string need);
+        int roomCount;
+        Room(std::string name, char status, std::string need);
         void renovated();
-        string getName(char input);
+        std::string getName() const;
+        ~Room();
 
-    }
+    };
+
+#endif

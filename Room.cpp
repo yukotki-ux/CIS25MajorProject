@@ -1,20 +1,28 @@
 #include "Room.h"
+// #include "Need.h"
 
-#include <iostream>
-
-using namespace std;
+#include <string>
 
 
-char status;
-string need;
+Room::Room(std::string name, char status, std::string need) {
 
-Room::Room()
+    this->name = name;
+    this->status = status;
+    this->need = need;
+}
 
-void Room::renovated();
+Room::~Room() {
 
-string Room::getName(char input){
-    int i
-    i = input;
-    return room[i]]->name;
+}
+
+void renovated(){
+
+}
+// getName(char input){
+//     int i = input;
+//     return Room[i]->name;
+// }
+std::string Room::getName() const {
+    return name;
 }
 
